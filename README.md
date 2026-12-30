@@ -8,6 +8,7 @@
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Simulation
 |  |
@@ -26,12 +27,18 @@
 | ------- |
 | [0001-two-sum](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/0001-two-sum) |
 | [0636-exclusive-time-of-functions](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/0636-exclusive-time-of-functions) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/0001-two-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
 | [0636-exclusive-time-of-functions](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/0636-exclusive-time-of-functions) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/OrbitCoder-Store/LeetCode-Store/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
